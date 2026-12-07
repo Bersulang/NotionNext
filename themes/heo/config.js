@@ -24,8 +24,14 @@ const CONFIG = {
 
   // 首页顶部通知条滚动内容，如不需要可以留空 []
   HEO_NOTICE_BAR: [
-    { title: '欢迎来到我的博客', url: '' },
-    { title: '访问文档中心获取更多帮助', url: '' }
+    {
+      title: '开源项目 Kovra v1.2.0：Rust + Tauri 2 + 零 SDK MCP Server',
+      url: 'https://kovra.link'
+    },
+    {
+      title: '开源项目 Citea：Java 21 + FastAPI + pgvector 可溯源 RAG',
+      url: 'https://github.com/Bersulang/citea'
+    }
   ],
   HEO_NOTICE_BAR_INTERVAL: 3000, // 多条通知的切换间隔，单位毫秒；非正数或无效值回退为 3000
 
@@ -35,19 +41,19 @@ const CONFIG = {
   HEO_HERO_BODY_REVERSE: false,
 
   // 英雄区(首页顶部大卡)
-  HEO_HERO_TITLE_1: '分享编程',
-  HEO_HERO_TITLE_2: '与思维认知',
+  HEO_HERO_TITLE_1: '工程架构',
+  HEO_HERO_TITLE_2: '与 AI 系统实践',
   HEO_HERO_TITLE_3: 'Bersulang.top',
   HEO_HERO_TITLE_4: '',
-  HEO_HERO_TITLE_5: '欢迎您的光临😊😊！',
+  HEO_HERO_TITLE_5: 'AI Full-Stack · Agent Infra · Backend',
   HEO_HERO_TITLE_LINK: 'https://www.bersulang.top/',
   // 英雄区遮罩文字
   HEO_HERO_COVER_TITLE: '随便逛逛',
 
   // 英雄区显示三个置顶分类
-  HEO_HERO_CATEGORY_1: { title: '必看精选', url: '/tag/必看精选' },
-  HEO_HERO_CATEGORY_2: { title: '热门文章', url: '/tag/热门文章' },
-  HEO_HERO_CATEGORY_3: { title: '实用教程', url: '/tag/实用教程' },
+  HEO_HERO_CATEGORY_1: { title: '精选推荐', url: '/tag/推荐' },
+  HEO_HERO_CATEGORY_2: { title: '工程开发', url: '/tag/开发' },
+  HEO_HERO_CATEGORY_3: { title: '架构思考', url: '/tag/思考' },
 
   // 英雄区右侧推荐文章标签, 例如 [推荐] , 最多六篇文章; 若留空白''，则推荐最近更新文章
   HEO_HERO_RECOMMEND_POST_TAG: '推荐',
@@ -59,13 +65,10 @@ const CONFIG = {
 
   // 右侧个人资料卡牌欢迎语，点击可自动切换
   HEO_INFOCARD_GREETINGS: [
-    '你好！我是',
-    '🔍 分享与热心帮助',
-    '🤝 专修交互与设计',
-    '🏃 脚踏实地行动派',
-    '🏠 智能家居小能手',
-    '🤖️ 数码科技爱好者',
-    '🧱 团队小组发动机'
+    '👋 你好！我是',
+    '⚡ AI 全栈 & 后端工程',
+    '🦀 Rust / MCP / Agent Infra',
+    '☕ Java 21 / Python / FastAPI'
   ],
 
   // 个人资料底部按钮
@@ -76,66 +79,66 @@ const CONFIG = {
   HEO_INFO_CARD_ICON_ORCID: 'fab fa-orcid',
   HEO_INFO_CARD_ICON_CSDN: 'fab fa-csdn',
   HEO_INFO_CARD_ICON_JUEJIN: 'fab fa-juejin',
-  HEO_INFO_CARD_URL3: 'https://www.bersulang.top/',
-  HEO_INFO_CARD_TEXT3: '了解更多',
+  HEO_INFO_CARD_URL3: '/about',
+  HEO_INFO_CARD_TEXT3: '关于我',
 
   // 用户技能图标
   HEO_GROUP_ICONS: [
     {
-      title_1: 'AfterEffect',
-      img_1: '/images/heo/20239df3f66615b532ce571eac6d14ff21cf072602.webp',
-      color_1: '#989bf8',
-      title_2: 'Sketch',
-      img_2: '/images/heo/2023e0ded7b724a39f12d59c3dc8fbdc7cbe074202.webp',
+      title_1: 'Rust',
+      img_1: '/images/heo/stack/rust.svg',
+      color_1: '#f7ede2',
+      title_2: 'Java',
+      img_2: '/images/heo/stack/java.svg',
+      color_2: '#ffffff'
+    },
+    {
+      title_1: 'Python',
+      img_1: '/images/heo/stack/python.svg',
+      color_1: '#1e293b',
+      title_2: 'TypeScript',
+      img_2: '/images/heo/stack/typescript.svg',
+      color_2: '#007acc'
+    },
+    {
+      title_1: 'Spring Boot',
+      img_1: '/images/heo/stack/spring.svg',
+      color_1: '#1f2937',
+      title_2: 'FastAPI',
+      img_2: '/images/heo/stack/fastapi.svg',
+      color_2: '#ffffff'
+    },
+    {
+      title_1: 'PostgreSQL',
+      img_1: '/images/heo/stack/postgresql.svg',
+      color_1: '#e8f1f8',
+      title_2: 'Redis',
+      img_2: '/images/heo/stack/redis.svg',
       color_2: '#ffffff'
     },
     {
       title_1: 'Docker',
-      img_1: '/images/heo/20231108a540b2862d26f8850172e4ea58ed075102.webp',
-      color_1: '#57b6e6',
-      title_2: 'Photoshop',
-      img_2: '/images/heo/2023e4058a91608ea41751c4f102b131f267075902.webp',
-      color_2: '#4082c3'
-    },
-    {
-      title_1: 'FinalCutPro',
-      img_1: '/images/heo/20233e777652412247dd57fd9b48cf997c01070702.webp',
+      img_1: '/images/heo/stack/docker.svg',
       color_1: '#ffffff',
-      title_2: 'Python',
-      img_2: '/images/heo/20235c0731cd4c0c95fc136a8db961fdf963071502.webp',
-      color_2: '#ffffff'
+      title_2: 'Node.js',
+      img_2: '/images/heo/stack/nodejs.svg',
+      color_2: '#1e293b'
     },
     {
-      title_1: 'Swift',
-      img_1: '/images/heo/202328bbee0b314297917b327df4a704db5c072402.webp',
-      color_1: '#eb6840',
-      title_2: 'Principle',
-      img_2: '/images/heo/2023f76570d2770c8e84801f7e107cd911b5073202.webp',
-      color_2: '#8f55ba'
+      title_1: 'Vue.js',
+      img_1: '/images/heo/stack/vuejs.svg',
+      color_1: '#ecfdf5',
+      title_2: 'React',
+      img_2: '/images/heo/stack/react.svg',
+      color_2: '#20232a'
     },
     {
-      title_1: 'illustrator',
-      img_1: '/images/heo/20237359d71b45ab77829cee5972e36f8c30073902.webp',
-      color_1: '#f29e39',
-      title_2: 'CSS3',
-      img_2: '/images/heo/20237c548846044a20dad68a13c0f0e1502f074602.webp',
-      color_2: '#2c51db'
-    },
-    {
-      title_1: 'JS',
-      img_1: '/images/heo/2023786e7fc488f453d5fb2be760c96185c0075502.webp',
-      color_1: '#f7cb4f',
-      title_2: 'HTML',
-      img_2: '/images/heo/202372b4d760fd8a497d442140c295655426070302.webp',
-      color_2: '#e9572b'
-    },
-    {
-      title_1: 'Git',
-      img_1: '/images/heo/2023ffa5707c4e25b6beb3e6a3d286ede4c6071102.webp',
-      color_1: '#df5b40',
-      title_2: 'Rhino',
-      img_2: '/images/heo/20231ca53fa0b09a3ff1df89acd7515e9516173302.webp',
-      color_2: '#1f1f1f'
+      title_1: 'MySQL',
+      img_1: '/images/heo/stack/mysql.svg',
+      color_1: '#f8fafc',
+      title_2: 'Git',
+      img_2: '/images/heo/stack/git.svg',
+      color_2: '#fff1ed'
     }
   ],
 
